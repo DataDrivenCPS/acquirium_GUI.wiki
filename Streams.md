@@ -7,7 +7,7 @@ A stream is a series of time-stamped values. Streams are registered with the Acq
 The below table explains each column of the streams window's table:
 
 | Column | Purpose | 
-|-------|-----|
+|:------:|:---:|
 | Label | The name of the stream. |
 | Latest value | The latest measurement value observed from the stream. |
 | Unit | The unit of the stream's measurement. |
