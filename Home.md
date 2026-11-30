@@ -6,7 +6,9 @@
 | Page | Summary | 
 | :---: | :--- | 
 | [Getting started](https://github.com/DataDrivenCPS/acquirium_GUI/wiki/Getting-started) | Installing and launching the Acquirium GUI
+| [Building queries](https://github.com/DataDrivenCPS/acquirium_GUI/wiki/Building-queries) | An overview of building queries
 | [Streams](https://github.com/DataDrivenCPS/acquirium_GUI/wiki/Streams) | Using and querying streams
+| [Customizing settings](https://github.com/DataDrivenCPS/acquirium_GUI/wiki/Customizing-settings) | Customizing GUI settings
 
 ### Reference
 
