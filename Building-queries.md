@@ -28,6 +28,9 @@
 
 TODO
 
+<img width="667" height="178" alt="A blank filter step is shown in the query builder." src="https://github.com/user-attachments/assets/2fa0ee88-a763-4d69-bebb-5b06ef55e13b" />
+
+
 ## Adding measurements
 
 > Query the time-series measurements from your entity metadata.
