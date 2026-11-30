@@ -14,7 +14,12 @@ Use `acquirium-gui --help / acquirium-gui --h` to view all command options.
 
 The `--address` argument allows you to provide the URL of an existing Acquirium server. The Acquirium GUI will start in _attached_ mode, meaning a shutdown of the GUI will not result in a shutdown of the existing server.
 
-> `acquirium-gui --address http://127.0.0.1:8000`
+> `acquirium-gui --address http://127.0.0.1:8008`
+
+
+| ⚠️ Warning |
+| :--- |
+| By default, the Acquirium GUI starts on port 8008. Ensure your existing Acquirium server does not also use port 8008 to avoid connection issues. If you need to change the port, refer to the `--port` documentation below. |
 
 ### Starting a new Acquirium server with an existing config
 
@@ -23,6 +28,7 @@ The `--config` argument allows you to provide an existing `acquirium.toml` file 
 If a configuration file is not specified, Acquirium will start with populated, metadata-only sample data. By default, the GUI will search for `acquirium.toml` in the folder where the GUI is started.
 
 > `acquirium-gui --config files/acquirium.toml`
+
 
 ### Other arguments
 
