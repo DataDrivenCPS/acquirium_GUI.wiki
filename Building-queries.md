@@ -1,4 +1,4 @@
-> When querying data in Acquirium, think of building queries as chaining parts together. For example, you might want to explore all tanks related downstream from all pumps in your model. You could achieve this by adding a tank entity, relating pump entities in the downstream direction, and then filtering on attributes or adding a measurement view. There are multiple ways to achieve the same query!
+> When querying data in Acquirium, think of building queries as chaining parts together. For example, you might want to explore all tanks related downstream from all pumps in your model. You could achieve this by adding the tank entity class, relating pump entities in the downstream direction, and then filtering on attributes or adding a measurement view. There are multiple ways to achieve the same query!
 
 ## Adding entities
 
@@ -13,7 +13,7 @@
 
 > Relate other entities to your original entity class you added.
 - Click the 'Add related entity' button to append the 'related' step to your query. 
-- Type the entity class you'd like to relate into the Class box. You can add a nickname to your entity class with the Alias box. If using an alias with the entity you'd like to relate _from_, type its alias into the 'From alias' button.
+- Type the entity class you'd like to relate into the Class box. You can add a nickname to your entity class with the Alias box. If using an alias with the entity class you'd like to relate _from_, type its alias into the 'From alias' button.
 
 ### Advanced options
 
@@ -32,7 +32,7 @@ TODO
 
 > Query the time-series measurements from your entity metadata.
 - Click the 'Use measurements' button to append the 'measurement' step to your query.
-- Restrict measurements to an alias by typing the alias into the 'From alias'  box.
+- Restrict measurements to a previous alias by typing the alias into the 'From alias'  box.
 - Specify a nickname for the measurements column by typing a nickname into the Alias box.
 
 ### Advanced options
