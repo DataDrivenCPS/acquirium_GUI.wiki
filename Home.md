@@ -1,5 +1,5 @@
 ## Welcome!
-<sup><sub>This wiki is updated through Release 1.0.0.</sub></sup>
+<sub>This wiki is updated through Release 1.0.0.</sub>
 
 ### Using the GUI
 
