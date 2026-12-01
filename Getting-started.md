@@ -14,7 +14,7 @@ Use `acquirium-gui --help / acquirium-gui --h` to view all command options.
 
 The `--address` argument allows you to provide the URL of an existing Acquirium server. The Acquirium GUI will start in _attached_ mode, meaning a shutdown of the GUI will not result in a shutdown of the existing server.
 
-> `acquirium-gui --address http://127.0.0.1:8008`
+> `acquirium-gui --address http://127.0.0.1:8080`
 
 
 | ⚠️ Warning |
