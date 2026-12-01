@@ -37,7 +37,7 @@ The readings table must be viewed in a narrow format for data aggregation to occ
 
 Users have the option to select summary statistics from the dropdown to aggregate data. By default, count is selected, but the following statistics are available:
 
-| Method   | Description |
+| Statistic   | Description |
 | -------- | :------ |
 | count  | The number of readings per measurement. |
 | mean | The average of the measurement readings. |
