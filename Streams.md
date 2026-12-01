@@ -4,6 +4,9 @@ A stream is a series of time-stamped values. Streams are registered with the Acq
 
 ## The streams window
 
+<img width="723" height="478" alt="A screenshot of the streams window with the WaterTAP seawater-ro model. The cartridge-filtration-out-toc-concentration stream is selected. The label, latest value, and unit columns are displayed." src="https://github.com/user-attachments/assets/de0c956d-6d75-49e8-af5e-adb8b37f910a" />
+
+
 The below table explains each column of the streams window's table:
 
 | Column | Purpose | 
