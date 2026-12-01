@@ -35,3 +35,9 @@ If a configuration file is not specified, Acquirium will start with populated, m
 * ``--host [host]`` - Choose the interface to listen on (127.0.0.1 by default)
 * ``--port [port]`` - Choose the port to listen on (8008 by default)
 * ``--dist [path]`` - For maintainers/developers only
+
+
+| 🗒️ Note |
+| :--- |
+| The `config` and `address` arguments can be used simultaneously, but `address` takes precedence. Keep this in mind when starting the GUI. |
+
