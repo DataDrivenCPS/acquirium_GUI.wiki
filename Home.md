@@ -9,6 +9,7 @@
 | [Building queries](https://github.com/DataDrivenCPS/acquirium_GUI/wiki/Building-queries) | An overview of building queries
 | [Streams](https://github.com/DataDrivenCPS/acquirium_GUI/wiki/Streams) | Using and querying streams
 | [Customizing settings](https://github.com/DataDrivenCPS/acquirium_GUI/wiki/Customizing-settings) | Customizing GUI settings
+| [Query results and exporting data](https://github.com/DataDrivenCPS/acquirium_GUI/wiki/Query-results-and-exporting-data) | Viewing query metadata and readings
 
 ### Reference
 
