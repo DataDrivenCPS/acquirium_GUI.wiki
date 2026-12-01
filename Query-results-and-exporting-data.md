@@ -1,4 +1,4 @@
-When queries are run, the metadata results are shown in the 'Query results window.'
+When queries are run using the 'Run' button in the 'Query builder window', the metadata results are shown in the 'Query results window.'
 
 <img width="684" height="292" alt="The tanks in the watertap seawater-ro model and their measurements." src="https://github.com/user-attachments/assets/ac153e08-d5c1-4cea-8105-1d413468f410" />
 
