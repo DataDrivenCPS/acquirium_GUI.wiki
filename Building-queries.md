@@ -26,9 +26,35 @@
 
 ## Filtering entities
 
-TODO
+> Filter entities and measurements based on attributes.
+> Relate other entities to your original entity class you added.
+- Click the 'Add filter step' button to append the 'where' step to your query. 
+- An alias is required to filter. Specify the alias to filter on by typing in the Alias box.
+- Multiple filters can be added for a single alias: Click the 'add filter' box.
+- Check the 'Exclude' box to exclude all entities of the alias that match the filter.
+- Click 'Remove filter' to remove the applied filter.
 
 <img width="667" height="178" alt="A blank filter step is shown in the query builder." src="https://github.com/user-attachments/assets/2fa0ee88-a763-4d69-bebb-5b06ef55e13b" />
+
+### Attribute table
+
+The attributes that you are able to filter on are listed below (Nodes include both entities and measurements):
+
+| Attribute | Applies to | Description |
+| :---: | :---- | :---: |
+| type  | All | The class of a node |
+| process | Entities | The treatment process an entity performs |
+| cp_type | Entities | The connection point of an entity |
+| medium | All | The substance of a node |
+| substance | Measurements | The substance or constituent being measured |
+| quantity_kind | Measurements | QUDT quantity kind |
+| unit | Measurements | QUDT unit |
+| enumeration_kind | Measurements | Kind of enum or property |
+| data_source | Measurements | The source of the measurement |
+| app | Measurements | The source app of the measurement |
+| is_disconnected | Measurements | Boolean of if a measurement is not linked to the plant graph |
+| label | All | Name of a node without the namespace |
+| id | All | Saved ID or URI of a node |
 
 
 ## Adding measurements
