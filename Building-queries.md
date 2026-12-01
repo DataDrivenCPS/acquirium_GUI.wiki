@@ -27,7 +27,7 @@
 ## Filtering entities
 
 > Filter entities and measurements based on attributes.
-> Relate other entities to your original entity class you added.
+
 - Click the 'Add filter step' button to append the 'where' step to your query. 
 - An alias is required to filter. Specify the alias to filter on by typing in the Alias box.
 - Multiple filters can be added for a single alias: Click the 'add filter' box.
