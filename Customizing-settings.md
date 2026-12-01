@@ -8,6 +8,10 @@ Occasionally, we would like to modify the query result output based on the data 
 
 * **Candidates Shown** - the maximum amount of top candidates the candidate pick list shows. If more candidates exist for free text matching than what is shown, only the top __n__ candidates by score are shown, where __n__ is the set number. (Default 5, range 2-20)
 
+| 🗒️ Note |
+| :--- |
+| Since the tie margin and minimum score settings work in conjunction, you may still have to choose between candidates if one setting triggers the candidate list while the other setting is met. |
+
 ### Query results settings
 
 * **Maximum Rows** - the maximum amount of rows for every query result. This does _not_ boost query performance, as rows are truncated after results are retrieved. (Default 1000, range 1-100,000)
