@@ -44,8 +44,8 @@ Users have the option to select summary statistics from the dropdown to aggregat
 | min | The minimum of the measurement readings. |
 | max | The maximum of the measurement readings. |
 | sum | The sum of the measurement readings. |
-| first | The newest reading of the measurement. |
-| last | The oldest reading of the measurement. |
+| first | The oldest reading of the measurement. |
+| last | The newest reading of the measurement. |
 
 ## Exporting data
 
